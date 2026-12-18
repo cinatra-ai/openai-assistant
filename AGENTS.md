@@ -18,4 +18,4 @@ The `assistant` block is fail-closed (`.strict()` at every level; `formatVersion
 
 ## CI
 
-`extension-kind-gate.mjs` runs the self-contained agent-kind gate (manifest shape + dependency-edge shape + README/license). The assistant declaration itself is validated by the monorepo declaration validator at install/registry time. Keep both green.
+The workflow `.github/workflows/extension-conformance-gate.yml` calls the shared extension conformance check of the application (manifest shape + dependency-edge shape + README/license). The assistant declaration itself is validated by the monorepo declaration validator at install/registry time. Keep both green.
